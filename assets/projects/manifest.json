@@ -32,12 +32,6 @@
       "dark": "project-rishvin-labs-dark.svg"
     },
     {
-      "repository": "n8n-ai-github-code-to-linkedin-publisher",
-      "slug": "n8n-ai-github-code-to-linkedin-publisher",
-      "light": "project-n8n-ai-github-code-to-linkedin-publisher-light.svg",
-      "dark": "project-n8n-ai-github-code-to-linkedin-publisher-dark.svg"
-    },
-    {
       "repository": "mbox-viewer",
       "slug": "mbox-viewer",
       "light": "project-mbox-viewer-light.svg",
@@ -48,6 +42,12 @@
       "slug": "handmatrix",
       "light": "project-handmatrix-light.svg",
       "dark": "project-handmatrix-dark.svg"
+    },
+    {
+      "repository": "Face-Mesh-Verification-System",
+      "slug": "face-mesh-verification-system",
+      "light": "project-face-mesh-verification-system-light.svg",
+      "dark": "project-face-mesh-verification-system-dark.svg"
     }
   ]
 }

@@ -138,17 +138,6 @@
 </a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/RishvinReddy/n8n-ai-github-code-to-linkedin-publisher">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-n8n-ai-github-code-to-linkedin-publisher-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-n8n-ai-github-code-to-linkedin-publisher-light.svg">
-  <img alt="n8n-ai-github-code-to-linkedin-publ… - Engineering project" src="./assets/projects/project-n8n-ai-github-code-to-linkedin-publisher-light.svg" width="100%">
-</picture>
-</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/RishvinReddy/mbox-viewer">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-mbox-viewer-dark.svg">
@@ -157,6 +146,8 @@
 </picture>
 </a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/RishvinReddy/HandMatrix">
 <picture>
@@ -166,9 +157,19 @@
 </picture>
 </a>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/RishvinReddy/Face-Mesh-Verification-System">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/project-face-mesh-verification-system-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-face-mesh-verification-system-light.svg">
+  <img alt="Face-Mesh-Verification-System - Engineering project" src="./assets/projects/project-face-mesh-verification-system-light.svg" width="100%">
+</picture>
+</a>
+</td>
 </tr>
 </table>
 <!-- STARRED_REPOS_END -->
+
 
 
 
