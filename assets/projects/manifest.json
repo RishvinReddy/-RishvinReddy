@@ -8,12 +8,6 @@
       "dark": "project-rishvinreddy-github-io-dark.svg"
     },
     {
-      "repository": "rishvin-reddy-portfolio",
-      "slug": "rishvin-reddy-portfolio",
-      "light": "project-rishvin-reddy-portfolio-light.svg",
-      "dark": "project-rishvin-reddy-portfolio-dark.svg"
-    },
-    {
       "repository": "EcoBin-Smart-Waste-Management-System",
       "slug": "ecobin-smart-waste-management-system",
       "light": "project-ecobin-smart-waste-management-system-light.svg",
@@ -48,6 +42,12 @@
       "slug": "face-mesh-verification-system",
       "light": "project-face-mesh-verification-system-light.svg",
       "dark": "project-face-mesh-verification-system-dark.svg"
+    },
+    {
+      "repository": "Gov-Payroll-System",
+      "slug": "gov-payroll-system",
+      "light": "project-gov-payroll-system-light.svg",
+      "dark": "project-gov-payroll-system-dark.svg"
     }
   ]
 }
